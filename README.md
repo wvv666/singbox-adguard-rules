@@ -22,7 +22,7 @@ sing-box 广告拦截规则集：自动同步上游规则、合并去重、编�
    217heidai-adblockdns  241,897 条
    GOODBYEADS-dns        116,951 条
    anti-ad-adguard       94,459 条
-   qq5460168-dns         15,296 条
+   qq5460168-dns         15,298 条
    GOODBYEADS-allow      93 条
 ```
 
