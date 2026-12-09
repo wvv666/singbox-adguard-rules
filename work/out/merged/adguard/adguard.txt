@@ -312613,14 +312613,14 @@
 ! Title: 酷安广告规则
 ! Homepage: https://github.com/qq5460168/AD886
 ! by: 酷安@那个谁520
-! Last Updated: 2026-12-08 09:16:39（北京时间）
-! Total count: 17309
+! Last Updated: 2026-12-09 17:40:59（北京时间）
+! Total count: 17323
 ! ────────────── 来源汇总 ──────────────
 !      8114 条  补充(Who520)
 !      3005 条  大萌主
 !      2190 条  本地补充(data/rules/adblock.txt)
 !       412 条  茯苓
-!      2605 条  5460
+!      2619 条  5460
 !        83 条  mphin
 !       474 条  秋风规则
 !        55 条  周木木
@@ -320484,7 +320484,7 @@
 ||zz101.ufueng.cn^
 ! 📋 规则来源：5460
 ! 🔗 原始地址：https://raw.githubusercontent.com/qq5460168/dangchu/main/black.txt
-! 📊 本区规则：2605 条
+! 📊 本区规则：2619 条
 ||04101115zzqzzq.metalnews.cn^
 ||0i.metalnews.cn^
 ||0q0lpa.com^
@@ -320500,6 +320500,7 @@
 ||1902.cp8-tz.hophdrill.com^
 ||197kpdz.com^
 ||1milgj.com^
+||1vztxr.com^
 ||1yze.taimei-t373.vip^
 ||20.qcsxjvc.cn^
 ||2028.com^
@@ -320508,17 +320509,24 @@
 ||254kpdz.com^
 ||256kpdz.com^
 ||273343.com^
+||275976.coupons^
 ||275aty.com^
+||278174.coupons^
 ||2e7zgbpky6h.chinese.freecodecamp.org^
 ||2sm5n37w3l.moxfyzi.net^
 ||2vjtskggs3agibm0o7cc9d28ubvk0cmgd9j87nv7uchurn61a50vvtef.weilayun.com^
 ||30es.cc^
+||310715.coupons^
+||318453.coupons^
 ||3p4.cn^
+||451515.coupons^
+||454751.coupons^
 ||49789c.com^
 ||4a9.cn^
 ||4h9cqt4acsaw-1318638261.cos.ap-chengdu.myqcloud.com^
 ||4pn.cn^
 ||510tl.com^
+||511051.lifestyle^
 ||51credit.com^
 ||51hicard.com^
 ||51rp.com^
@@ -320526,6 +320534,7 @@
 ||549htbet.com^
 ||565aitiyu.com^
 ||567tl.com^
+||571001.lifestyle^
 ||5ityx.com^
 ||5rt9osz.cc^
 ||60000000.icu^
@@ -320533,6 +320542,8 @@
 ||660pxbm.top^
 ||665tl.com^
 ||668in.vip^
+||672163.coupons^
+||673171.coupons^
 ||678tl.com^
 ||6nxdfc.top^
 ||6osurvos.fn.bytedance.net^
@@ -320847,6 +320858,7 @@
 ||cdn.xedwnq.top^
 ||cdn.xiangkanwang.com^
 ||cdn.xinstall.com^
+||cdng9d.vip^
 ||cf.iadsdk.apple.com^
 ||cftcredit.com^
 ||cgcr.wtzw.com^
@@ -321673,6 +321685,7 @@
 ||uploads2.gifshow.com^
 ||uploads2.ksapisrv.com^
 ||ups.cp31.ott.cibntv.net^
+||urlsc.trafficmanager.net^
 ||usertrack.alibaba-inc.com^
 ||usr-api.1sapp.com^
 ||ut.iadsdk.apple.com^
@@ -321763,6 +321776,7 @@
 ||webcast5-open-lq.douyin.com^
 ||wfsh.026o.cn^
 ||whoami.akamai.net^
+||wieuc.com^
 ||wjz-cdn.baidu.com^
 ||wm4.cn^
 ||wn.pos.baidu.com^
