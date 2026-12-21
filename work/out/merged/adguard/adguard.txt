@@ -314264,13 +314264,13 @@
 ! Title: 酷安广告规则
 ! Homepage: https://github.com/qq5460168/AD886
 ! by: 酷安@那个谁520
-! Last Updated: 2026-12-20 11:41:10（北京时间）
-! Total count: 17599
+! Last Updated: 2026-12-21 11:58:39（北京时间）
+! Total count: 17629
 ! ────────────── 来源汇总 ──────────────
 !      8066 条  补充(Who520)
 !      2999 条  大萌主
 !      2172 条  本地补充(data/rules/adblock.txt)
-!      3029 条  5460
+!      3059 条  5460
 !       412 条  茯苓
 !        83 条  mphin
 !       432 条  秋风规则
@@ -321713,7 +321713,7 @@
 ||zztxr.cn^
 ! 📋 规则来源：5460
 ! 🔗 原始地址：https://raw.githubusercontent.com/qq5460168/dangchu/main/black.txt
-! 📊 本区规则：3029 条
+! 📊 本区规则：3059 条
 ||0046fgek.gg^
 ||04101115zzqzzq.metalnews.cn^
 ||0i.metalnews.cn^
@@ -321737,6 +321737,7 @@
 ||20.qcsxjvc.cn^
 ||2028.com^
 ||21511.ua96.com^
+||2265.com^
 ||22wap.jiezibook.cn^
 ||230b2a2545cfa773.queniuck.com^
 ||254kpdz.com^
@@ -321937,6 +321938,7 @@
 ||adtest.tencentmusic.com^
 ||adtrack.e.kuaishou.com^
 ||adtrack.qianwen.com^
+||adv-deepseek.com.cn^
 ||advert.swiftpass.cn^
 ||advert.tadu.com^
 ||advertising.cn^
@@ -322072,6 +322074,7 @@
 ||bdbus-turbonet.baidu.com^
 ||bdlog.tanx.com^
 ||bdyingxiaocms.cdn.bcebos.com^
+||bear20.com^
 ||bestfenqi.com^
 ||beta2-ad-open-api.test.gifshow.com^
 ||bid-adx.vlion.cn^
@@ -322208,8 +322211,16 @@
 ||datacollector-sea.soulapp.cn^
 ||datahub.zhihu.com^
 ||datk.anythinktech.com^
+||dbrg.tianjimedia.com^
 ||ddd.dalifacai.top^
+||deepersk.com.cn^
 ||deeplink.umeng.com^
+||deepseek-ai-n785io6.gamma.site^
+||deepseek-hh.com.cn^
+||deepseek-nw.com^
+||deepseekdc.net^
+||deepseekj.com.cn^
+||deepseekmo.com.cn^
 ||default.cn.sz.wagbridge.ad.alibabacorp.com^
 ||default.cn.wagbridge.ad.alibabacorp.com^
 ||detail-adsapi.vivo.com.cn^
@@ -322240,6 +322251,7 @@
 ||download.adsage.com^
 ||download.qidian.com^
 ||download1.vzuu.com^
+||downza.cn^
 ||drml.video.iqiyi.com^
 ||drs.wtzw.com^
 ||dsp-test-x.jd.com^
@@ -322268,6 +322280,7 @@
 ||en.btcprofit.we-trck.com^
 ||ep1.adtrafficquality.google^
 ||er.dcloud.net.cn^
+||erfdiasl.com^
 ||errdom.oss-cn-heyuan.aliyuncs.com^
 ||errlog.umeng.com^
 ||errnewlog.umeng.com^
@@ -322290,6 +322303,7 @@
 ||fclickv4.baidu.com^
 ||fd.qchannel03.cn^
 ||fd2.qchannel03.cn^
+||fengcv.cn^
 ||fenqile.cn^
 ||fenqile.com^
 ||ffbzp2r.cc^
@@ -322369,6 +322383,7 @@
 ||hd.xiaojukeji.com^
 ||headlinelogic.com^
 ||help.jr.mi.com^
+||hen360.com^
 ||heytapugc.com^
 ||hfcmjb.xn--kcr199eq1bw73c.com^
 ||hfgzmxncbkvleid.cc^
@@ -322436,6 +322451,7 @@
 ||ironsrc.mobi^
 ||is-lq.snssdk.com^
 ||isecure.vivo.com.cn^
+||ishaohuang.com^
 ||isrpt-in.gdt.qq.com^
 ||isrpt-vn.gdt.qq.com^
 ||j5z.cn^
@@ -322597,6 +322613,7 @@
 ||magellan.alimama.com^
 ||magicmarketing-drcn.platform.hihonorcloud.com^
 ||main.gamecenter.vivo.com.cn^
+||maiyadi.com^
 ||manual.sensorsdata.cn^
 ||maomixiaoshuo.com^
 ||mapp.360.cn^
@@ -322824,6 +322841,7 @@
 ||qps.000aaap2023.com^
 ||qqpublic.qpic.cn^
 ||qt.haitangw.net^
+||qudonggou.com^
 ||query.dcdn.baidu.com^
 ||quicktracking-api.bigdatacq.com^
 ||qy.qchannel03.cn^
@@ -322889,6 +322907,7 @@
 ||sec.umeng.com^
 ||secgw-default.cn.nt.wagbridge.ad.alibabacorp.com.gds.alibabadns.com^
 ||security.snssdk.com^
+||sengfeng.cn^
 ||sensorsdata.xunyou.mobi^
 ||sentry-app.ireader.com^
 ||serv.vip.iqiyi.com^
@@ -322956,6 +322975,7 @@
 ||style-browse-openapi.test.gifshow.com^
 ||su.iadsdk.apple.com^
 ||subscribe.vivo.com.cn^
+||sucaibar.com^
 ||sv.adintl.cn^
 ||svip.high24-playback.com^
 ||swan-api.iqiyi.com^
@@ -322980,6 +323000,9 @@
 ||tangram-config.gdt.qq.com^
 ||taoguaji.com^
 ||tb6999.com^
+||tbtool-tx.com.cn^
+||tbtool.ijinshan.com^
+||tbtools.net^
 ||tczyt8.cn^
 ||terms.alicdn.com^
 ||test.tv.video.qq.com^
@@ -323034,8 +323057,13 @@
 ||ts1703360599.xn--gor54rzzhjt7b.xn--fiqs8s^
 ||ts1703360599.xn--vhqt2hvuhr1h113abiq.xn--fiqs8s^
 ||ts1706351603.inlbsid.cn^
+||tslcyh.cn^
 ||tt.cn^
 ||ttc.gdt.qq.com^
+||tubaapp.cn^
+||tubagongju.cn^
+||tubatool.qingmo.net^
+||tubatoolbox.cn^
 ||tv.qhdaohang.cn^
 ||tv.snssdk.com^
 ||tvnhe5.vip^
@@ -323264,6 +323292,7 @@
 ||www.zubo1139.com^
 ||www.zzztl.com^
 ||wxunz.275976.coupons^
+||wxxzwy.cn^
 ||wzyzxedkgs.com^
 ||xbgbzz.com^
 ||xcwl.tech^
